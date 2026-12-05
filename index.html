@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Victoria · Penteados e Tranças</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:#f7efec;--card:#fdf9f7;--ink:#2d1f22;--soft:#6e5a5e;--line:#e8d6d2;
+--terra:#b0405b;--terra-ink:#fdf2f4;--moss:#3e2530;--moss-ink:#f4e8ea;--leaf:#5f7a4a;--wood:#8a5a3b}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px)}
+h3{font-size:22px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:700 16px/1 "DM Sans",sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.btn.pri{background:var(--terra);color:var(--terra-ink)}
+.btn.pri:hover{background:color-mix(in srgb,var(--terra) 85%,black)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand .mk{width:38px;height:38px;border-radius:50%;background:var(--terra);color:var(--terra-ink);display:grid;place-items:center;font:22px Marcellus,serif}
+.brand b{font:22px Marcellus,serif;font-weight:400}
+nav .links{display:flex;gap:18px;font-weight:500}
+nav .links a{text-decoration:none;padding:8px 0}
+nav .links a:hover{color:var(--terra)}
+@media(max-width:700px){nav .links{display:none}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(52px,8vw,96px);color:var(--terra)}
+.hero .kick{font:500 15px "DM Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:0 0 8px}
+.hero .sub{font-size:19px;color:var(--soft);max-width:30em;margin:18px 0 26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;color:var(--soft)}
+.facts b{color:var(--ink);font-weight:700}
+.arch{position:relative;max-width:440px;justify-self:center;width:100%}
+.arch .ph{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:10px solid var(--terra);background:var(--terra)}
+.arch .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.shelf{height:22px;margin:-4px -6% 0;border-radius:4px;background:repeating-linear-gradient(90deg,#8a5a3b 0 18px,#7a4e32 18px 21px,#946446 21px 46px,#80543a 46px 48px);box-shadow:0 10px 0 -4px #5e3c26}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.arch{max-width:330px;order:1}.hero .txt{order:2}.hero .sub{margin-top:8px}.hero .ctas{gap:10px}.hero .ctas .btn{padding:0 14px;font-size:15px}}
+.book{background:var(--moss);color:var(--moss-ink)}
+.book .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:22px}
+.book .head p{margin:6px 0 0;color:#d8c6cb}
+.panel{background:var(--card);color:var(--ink);border-radius:22px;padding:clamp(16px,3vw,32px);box-shadow:0 1px 0 rgba(0,0,0,.1)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.steps li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--line) 45%,transparent);font-size:15px;font-weight:500;color:var(--soft)}
+.steps li em{font-style:normal}
+.steps li span{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--line);color:var(--ink);font-weight:700;font-size:14px}
+.steps li.on{background:var(--terra);color:var(--terra-ink)}
+.steps li.on span{background:var(--terra-ink);color:var(--terra)}
+.steps li.done span{background:var(--leaf);color:#fff}
+@media(max-width:640px){.steps li{justify-content:center;padding:8px}.steps li em{display:none}.steps li.on em{display:inline}.steps{grid-template-columns:auto auto auto auto;justify-content:start}}
+.view h3{margin-bottom:6px}
+.hint{color:var(--soft);margin:0 0 18px;font-size:15px}
+.pro{display:flex;align-items:center;gap:18px;width:100%;max-width:520px;padding:14px;border-radius:18px;border:2px solid var(--line);background:transparent;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.pro img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:50% 18%;flex:none}
+.pro[aria-pressed=true]{border-color:var(--terra);background:color-mix(in srgb,var(--terra) 8%,transparent)}
+.pro b{font:22px Marcellus,serif;display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px}
+.chip{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:inherit;font:500 15px "DM Sans",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--moss);border-color:var(--moss);color:var(--moss-ink)}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px}
+.svc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 14px;padding:12px;border-radius:14px;border:1.5px solid var(--line);align-content:start}
+.svc img{grid-row:span 3;width:96px;height:96px;border-radius:12px;object-fit:cover}
+.svc.on{border-color:var(--terra);background:color-mix(in srgb,var(--terra) 7%,transparent)}
+.svc>b{font-weight:700;font-size:17px;align-self:end}
+.svc small{color:var(--soft);font-size:14px}
+.op{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:inherit;font:500 15px "DM Sans",sans-serif;cursor:pointer;text-align:left;margin-top:4px}
+.op b{white-space:nowrap;color:var(--terra)}
+.op:hover{border-color:var(--terra)}
+.op[aria-pressed=true]{background:var(--terra);border-color:var(--terra);color:var(--terra-ink)}
+.op[aria-pressed=true] b{color:var(--terra-ink)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.bar{position:sticky;bottom:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;justify-content:space-between;margin:20px calc(-1*clamp(16px,3vw,32px)) calc(-1*clamp(16px,3vw,32px));padding:14px clamp(16px,3vw,32px);background:var(--card);border-top:1px solid var(--line);border-radius:0 0 22px 22px}
+.bar .tot{font-size:15px;color:var(--soft)}
+.bar .tot b{font-size:20px;color:var(--ink);white-space:nowrap}
+.bar .act{display:flex;gap:10px;margin-left:auto}
+.days{display:grid;grid-auto-flow:column;grid-auto-columns:76px;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.day{scroll-snap-align:start;display:grid;justify-items:center;gap:2px;padding:10px 4px;border-radius:14px;border:1.5px solid var(--line);background:transparent;color:inherit;font:inherit;cursor:pointer}
+.day small{font-size:13px;color:var(--soft);text-transform:capitalize}
+.day b{font:26px Marcellus,serif}
+.day[aria-pressed=true]{background:var(--terra);border-color:var(--terra);color:var(--terra-ink)}
+.day[aria-pressed=true] small{color:var(--terra-ink)}
+.mrow{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 10px}
+.mrow .arr{display:flex;gap:6px}
+.mrow .arr button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:inherit;font-size:18px;cursor:pointer}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px;margin-top:14px}
+.time{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:transparent;color:inherit;font:700 16px "DM Sans",sans-serif;cursor:pointer;font-variant-numeric:tabular-nums}
+.time:hover{border-color:var(--terra)}
+.time[aria-pressed=true]{background:var(--terra);border-color:var(--terra);color:var(--terra-ink)}
+.empty{padding:18px;border-radius:12px;background:color-mix(in srgb,var(--line) 50%,transparent);color:var(--soft)}
+.conf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px)}
+@media(max-width:720px){.conf{grid-template-columns:minmax(0,1fr)}}
+.sum{border-radius:16px;background:color-mix(in srgb,var(--line) 40%,transparent);padding:18px}
+.sum dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px}
+.sum dt{color:var(--soft);font-size:15px}
+.sum dd{margin:0;font-weight:500}
+.sum .big{font:30px Marcellus,serif;color:var(--terra)}
+label{display:block;font-weight:500;font-size:15px;margin:0 0 6px}
+.fld{margin-bottom:14px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:16px "DM Sans",sans-serif}
+textarea{min-height:84px;resize:vertical}
+.err{color:var(--terra);font-size:14px;margin-top:4px;min-height:1em}
+.ok{text-align:center;padding:24px 0}
+.ok h3{font-size:30px;margin:10px 0}
+.ok .act{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.info .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:700px){.info .wrap{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.box h3{margin-bottom:14px;color:var(--terra)}
+.hrs{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hrs td{padding:7px 0;border-bottom:1px solid var(--line)}
+.hrs td:last-child{text-align:right;white-space:nowrap}
+.hrs tr.today td{color:var(--terra);font-weight:700}
+.cta-l{display:flex;align-items:center;gap:12px;text-decoration:none;padding:12px 0;border-bottom:1px solid var(--line)}
+.cta-l:last-child{border:0}
+.cta-l small{display:block;color:var(--soft);font-size:14px}
+.cta-l svg{flex:none;width:36px;height:36px}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center}
+.about img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;width:100%;border:8px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.about p{font-size:17px;max-width:36em}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0}
+.gal img{aspect-ratio:1;border:0;border-radius:12px;box-shadow:none}
+@media(max-width:700px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about>.wrap>img{max-width:340px}}
+footer{background:var(--moss);color:var(--moss-ink);text-align:center;font-size:15px}
+footer .shelf{margin:0 0 22px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#topo"><span class="mk">V</span><b>Victoria</b></a>
+  <div class="links"><a href="#agendar">Agendar</a><a href="#sobre">A Victoria</a><a href="#info">Horários</a><a href="#info">Endereço</a></div>
+  <a class="btn pri" href="#agendar" style="min-height:42px">Agendar</a>
+</div></nav>
+
+<header class="band hero" id="topo"><div class="wrap">
+  <div class="txt">
+    <p class="kick">Penteados e tranças · Santos</p>
+    <h1>Victoria</h1>
+    <p class="sub">Penteados, baby liss, coques, tiaras de tranças e tranças frontais e laterais feitos pela Victoria. Escolha o serviço, o dia e o horário em poucos toques.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#agendar">Quero agendar!</a>
+      <a class="btn ghost" href="https://wa.me/5513991997615" target="_blank" rel="noopener">Dúvidas no WhatsApp</a>
+    </div>
+    <div class="facts">
+      <span><b>Ter a sáb</b> 9h às 20h</span>
+      <span><b>Dom</b> 10h às 19h</span>
+      <span><b>Rádio Clube</b> · Santos</span>
+    </div>
+  </div>
+  <div class="arch">
+    <div class="ph"><img src="img/hero.jpg" alt="Victoria na ponte de Westminster, em Londres" style="object-position:58% 50%"></div>
+    <div class="shelf"></div>
+  </div>
+</div></header>
+
+<section class="band book" id="agendar"><div class="wrap">
+  <div class="head">
+    <div><h2>Faça seu agendamento</h2><p>Quatro passos e o pedido vai direto para o WhatsApp da Victoria.</p></div>
+  </div>
+  <div class="panel">
+    <ol class="steps" id="steps">
+      <li><span>1</span><em>Profissional</em></li>
+      <li><span>2</span><em>Serviços</em></li>
+      <li><span>3</span><em>Horário</em></li>
+      <li><span>4</span><em>Confirmar</em></li>
+    </ol>
+
+    <div class="view" id="v1">
+      <h3>Selecione uma profissional</h3>
+      <p class="hint">Quem vai cuidar do seu penteado.</p>
+      <button class="pro" id="pro" aria-pressed="false" type="button">
+        <img src="img/hero.jpg" alt="" style="object-position:58% 40%">
+        <span><b>Victoria</b><span style="color:var(--soft)">Penteados e tranças</span></span>
+      </button>
+    </div>
+
+    <div class="view" id="v2" hidden>
+      <h3>Selecione os serviços</h3>
+      <p class="hint">Pode escolher mais de um. O total e o tempo aparecem logo abaixo.</p>
+      <div class="chips" id="chips"></div>
+      <div class="svcs" id="svcs"></div>
+      <p class="note">Dúvidas sobre qual escolher? Chama no WhatsApp.</p>
+    </div>
+
+    <div class="view" id="v3" hidden>
+      <h3>Selecione o dia e o horário</h3>
+      <p class="hint" id="durHint"></p>
+      <div class="mrow"><b id="month"></b><div class="arr"><button type="button" id="dPrev" aria-label="Dias anteriores">‹</button><button type="button" id="dNext" aria-label="Próximos dias">›</button></div></div>
+      <div class="days" id="days"></div>
+      <div class="times" id="times"></div>
+    </div>
+
+    <div class="view" id="v4" hidden>
+      <h3>Confirme seu agendamento</h3>
+      <p class="hint">Confira os dados. Ao confirmar, abrimos o WhatsApp com a mensagem pronta para enviar à Victoria.</p>
+      <div class="conf">
+        <div class="sum"><div id="sum"></div></div>
+        <form id="form" novalidate>
+          <div class="fld"><label for="nome">Seu nome</label><input id="nome" autocomplete="name" placeholder="Nome e sobrenome"><div class="err" id="eNome"></div></div>
+          <div class="fld"><label for="tel">WhatsApp</label><input id="tel" inputmode="tel" autocomplete="tel" placeholder="(13) 90000-0000"><div class="err" id="eTel"></div></div>
+          <div class="fld"><label for="obs">Observações</label><p class="hint" style="margin:-2px 0 8px">Conte o comprimento do seu cabelo, o evento e mande referência de foto se tiver.</p><textarea id="obs" placeholder="Comprimento do cabelo, evento, referência de foto etc."></textarea></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="view ok" id="v5" hidden>
+      <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="var(--leaf)"/><path d="M19 33l9 9 17-19" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h3>Quase lá!</h3>
+      <p class="hint" style="margin:0 auto;max-width:32em">Seu pedido foi aberto no WhatsApp. É só tocar em enviar. A Victoria confirma o horário por lá.</p>
+      <div class="act">
+        <a class="btn pri" id="waAgain" target="_blank" rel="noopener" href="#">Abrir o WhatsApp de novo</a>
+        <button class="btn ghost" type="button" id="copy">Copiar mensagem</button>
+        <button class="btn ghost" type="button" id="restart">Novo agendamento</button>
+      </div>
+      <p class="note" id="copyMsg"></p>
+    </div>
+
+    <div class="bar" id="bar">
+      <div class="tot" id="tot">Nenhum serviço selecionado</div>
+      <div class="act">
+        <button class="btn ghost" type="button" id="back">Voltar</button>
+        <a class="btn pri" id="next" href="#" role="button">Próximo</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band about" id="sobre"><div class="wrap">
+  <img src="img/sobre.jpg" alt="Victoria de jaqueta marrom, com o cabelo ruivo solto">
+  <div>
+    <h2>Sobre mim</h2>
+    <p>Me chamo Victoria e faço penteados para todo tipo de ocasião: baby liss, coques, semi-presos, ponytails, laterais e tiaras de tranças.</p>
+    <div class="gal"><img src="img/s09.jpg" alt=""><img src="img/s16.jpg" alt=""><img src="img/s17.jpg" alt=""><img src="img/s26.jpg" alt=""></div>
+    <p>Tem um evento chegando ou quer sair do salão se sentindo linda? Vem fazer seu penteado comigo.</p>
+    <a class="btn pri" href="#agendar" style="margin-top:8px">Agendar com a Victoria</a>
+  </div>
+</div></section>
+
+<section class="band info" id="info"><div class="wrap">
+  <div class="box">
+    <h3>Horário de atendimento</h3>
+    <table class="hrs"><tbody id="hrs"></tbody></table>
+  </div>
+  <div class="box">
+    <h3>Endereço e contato</h3>
+    <a class="cta-l" href="https://www.google.com/maps/search/?api=1&query=Rua+Ant%C3%B4nio+Ludgero+dos+Santos%2C+55%2C+R%C3%A1dio+Clube%2C+Santos+SP" target="_blank" rel="noopener"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="var(--terra)"/><path d="M18 27s-6-6.2-6-10.5a6 6 0 0 1 12 0C24 20.8 18 27 18 27z" fill="none" stroke="#fff" stroke-width="2.2"/><circle cx="18" cy="16.5" r="2.2" fill="#fff"/></svg><span><b>Rua Antônio Ludgero dos Santos, 55</b><small>Rádio Clube · Santos · abrir no mapa</small></span></a>
+    <a class="cta-l" href="https://wa.me/5513991997615" target="_blank" rel="noopener"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="var(--leaf)"/><path d="M10 26l1.5-4.5A8 8 0 1 1 14.5 24.6z" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg><span><b>WhatsApp</b><small>(13) 99199-7615</small></span></a>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-top:0">
+  <div class="shelf"></div>
+  <p style="font:28px Marcellus,serif;margin:0 0 6px">Victoria</p>
+  <p style="margin:0">Penteados e tranças · Rua Antônio Ludgero dos Santos, 55 · Rádio Clube · Santos<br>WhatsApp (13) 99199-7615</p>
+</footer>
+
+<script>
+{
+/* ====== EDITE AQUI: serviços, valores (R$), duração (minutos) e foto ====== */
+const WHATS = '5513991997615';
+const S=(cat,nome,p,min,obs,img)=>({cat,nome,p,min,obs,img:'img/'+img+'.jpg'});
+const SERVICOS = [
+  S('Baby liss e coques','Baby Liss',65,60,'Somente o baby liss, a partir de R$ 60','s01'),
+  S('Baby liss e coques','Baby Liss – adicional',35,40,'A partir de R$ 35','s02'),
+  S('Baby liss e coques','Coque Lis',100,60,'','s03'),
+  S('Baby liss e coques','Coque Vic',75,60,'','s04'),
+  S('Laterais','Lateral Freestyle',120,180,'','s05'),
+  S('Laterais','Lateral Freestyle 2',70,60,'','s06'),
+  S('Penteados','Penteado',70,40,'Inclusos todos os acessórios','s07'),
+  S('Penteados','Penteado Basic',85,60,'','s08'),
+  S('Penteados','Penteado Cascata',80,40,'Incluso baby liss','s09'),
+  S('Penteados','Penteado Charming',75,60,'Incluso baby liss','s10'),
+  S('Penteados','Penteado Flora',95,60,'','s11'),
+  S('Penteados','Penteado Flower',135,120,'Inclusos os cachos','s12'),
+  S('Penteados','Penteado Junino',75,60,'Inclusos laços, brilhos e pipocas','s13'),
+  S('Penteados','Penteado Lunna',85,60,'Incluso somente o baby liss','s14'),
+  S('Penteados','Penteado Luxo',80,60,'Inclusos baby liss e brilhos','s15'),
+  S('Penteados','Penteado Princess',115,120,'','s16'),
+  S('Penteados','Penteado Rapunzel',100,120,'','s17'),
+  S('Penteados','Penteado Sarah',80,60,'Incluso baby liss e banho de glitter (no cabelo)','s18'),
+  S('Penteados','Penteado Semi',85,60,'Inclusos os cachos','s19'),
+  S('Penteados','Penteado Semi 2',90,60,'Incluso baby liss','s20'),
+  S('Penteados','Penteado Shine',80,60,'Incluso baby liss','s21'),
+  S('Penteados','Penteado Storti',85,60,'','s22'),
+  S('Penteados','Penteado Summer',85,60,'','s23'),
+  S('Penteados','Ponytail',95,60,'Incluso baby liss','s24'),
+  S('Tiaras de tranças','Tiara de tranças',85,120,'','s25'),
+  S('Tiaras de tranças','Tiara de tranças 1',90,120,'Inclusos 5 acessórios','s26'),
+  S('Tiaras de tranças','Tiara de tranças 10',90,120,'Inclusos os acessórios','s27'),
+  S('Tiaras de tranças','Tiara de tranças 10B',90,120,'Inclusos os acessórios','s28'),
+  S('Tiaras de tranças','Tiara de tranças 11',85,120,'Inclusos os acessórios','s29'),
+  S('Tiaras de tranças','Tiara de tranças 12',95,120,'Inclusos os acessórios','s30'),
+  S('Tiaras de tranças','Tiara de tranças 15',120,120,'Inclusos os acessórios','s31'),
+  S('Tiaras de tranças','Tiara de tranças 16',95,120,'Inclusos os acessórios','s32'),
+  S('Tiaras de tranças','Tiara de tranças 17',80,120,'Inclusos a linha e os acessórios','s33'),
+  S('Tiaras de tranças','Tiara de tranças 19',80,120,'Inclusos os acessórios','s34'),
+  S('Tiaras de tranças','Tiara de tranças 2',80,120,'Inclusos 3 acessórios','s35'),
+  S('Tiaras de tranças','Tiara de tranças 20',90,120,'','s36'),
+  S('Tiaras de tranças','Tiara de tranças 4',80,120,'Inclusos 3 acessórios','s37'),
+  S('Tiaras de tranças','Tiara de tranças 5',95,120,'Inclusos 3 acessórios','s38'),
+  S('Tiaras de tranças','Tiara de tranças 6',95,120,'Inclusos 3 acessórios','s39'),
+  S('Tiaras de tranças','Tiara de tranças 7',85,120,'Incluso o fio de cetim','s40'),
+  S('Tranças frontais','Trança Cruzada',75,60,'Inclusos 2 acessórios','s41'),
+  S('Tranças frontais','Trança Cruzada 2',65,45,'Inclusos os acessórios','s42'),
+  S('Tranças frontais','Trança Frontal 1',70,45,'Inclusos os acessórios','s43'),
+  S('Tranças frontais','Trança Frontal 2',70,40,'Inclusos 2 acessórios','s44'),
+  S('Tranças frontais','Trança Frontal 3',65,40,'Inclusos 2 acessórios','s45'),
+  S('Tranças frontais','Trança Frontal 4',65,45,'Inclusos 2 acessórios','s46'),
+  S('Tranças frontais','Trança Frontal 5',80,60,'Inclusos os acessórios','s47'),
+  S('Tranças frontais','Trança Frontal 6',80,60,'Inclusos 2 acessórios','s48'),
+  S('Tranças frontais','Trança Frontal 7',65,40,'Incluso 1 acessório','s49'),
+  S('Tranças frontais','Trança Frontal 8',65,45,'Inclusos os acessórios','s50'),
+  S('Tranças frontais','Trança Frontal 9',85,60,'Inclusos os acessórios','s51'),
+  S('Tranças frontais','Trança Frontal 10',65,40,'Inclusos os acessórios','s52'),
+  S('Tranças frontais','Trança Frontal 11',65,45,'Inclusos 2 acessórios','s53'),
+  S('Tranças frontais','Trança Frontal 12',70,40,'Inclusos os acessórios','s54'),
+  S('Tranças frontais','Trança Frontal 13',65,40,'Inclusos os acessórios','s55'),
+  S('Tranças frontais','Trança Frontal 14',60,45,'Inclusos os acessórios','s56'),
+  S('Tranças frontais','Trança Frontal 15',60,60,'Inclusos os acessórios','s57'),
+  S('Tranças frontais','Trança Frontal 16',60,45,'Inclusos os acessórios','s58'),
+  S('Tranças frontais','Trança Frontal 17',65,40,'Inclusos os acessórios','s59'),
+  S('Tranças frontais','Trança Frontal 18',75,40,'Inclusos todos os acessórios','s60'),
+  S('Laterais','Trança Lateral 1',75,40,'Inclusos 3 acessórios','s61'),
+  S('Laterais','Trança Lateral 2',65,40,'Incluso 1 acessório','s62'),
+  S('Laterais','Trança Lateral 3',75,45,'Inclusos os acessórios','s63'),
+  S('Laterais','Trança Lateral 4',75,40,'Inclusos todos os acessórios','s64'),
+  S('Laterais','Trança Lateral 5',60,45,'Inclusos os acessórios','s65'),
+  S('Laterais','Trança Lateral 6',70,45,'Inclusos os acessórios','s66'),
+  S('Laterais','Trança Lateral 7',65,45,'Inclusos os acessórios','s67'),
+  S('Laterais','Trança Lateral 8',70,40,'Inclusos os acessórios','s68'),
+  S('Laterais','Trança Lateral 9',70,40,'Inclusos todos os acessórios','s69'),
+  S('Laterais','Trança Lateral Ondulada',80,60,'Inclusos os acessórios','s70'),
+  S('Laterais','Trança Ondulada',80,40,'Inclusos todos os acessórios','s71'),
+  S('Tranças frontais','Trança Frontal 19',70,40,'Inclusos os acessórios','s72')
+];
+/* Horário por dia da semana (0 = domingo). null = fechado */
+const HORARIO = {0:['10:00','19:00'],1:null,2:['09:00','20:00'],3:['09:00','20:00'],4:['09:00','20:00'],5:['09:00','20:00'],6:['09:00','20:00']};
+const INTERVALO = 30, ANTECEDENCIA = 60, DIAS = 30;
+/* ==================================================================== */
+
+const $ = s => document.querySelector(s);
+const DN = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const brl = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const toMin = t => {const [h,m]=t.split(':').map(Number);return h*60+m};
+const hm = m => String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const dur = m => {if(!m)return '—';const h=Math.floor(m/60),r=m%60;return (h?h+'h':'')+(r?(h?' ':'')+r+'min':'')};
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const st = {step:1, pro:false, sel:new Set(), cat:'Todos', day:null, time:null, msg:''};
+
+{
+  const order=[1,2,3,4,5,6,0], today=new Date().getDay();
+  $('#hrs').innerHTML=order.map(d=>`<tr class="${d===today?'today':''}"><td>${DN[d]}${d===today?' (hoje)':''}</td><td>${HORARIO[d]?HORARIO[d].join(' – '):'Fechado'}</td></tr>`).join('');
+}
+
+const cats=['Todos',...new Set(SERVICOS.map(s=>s.cat))];
+const total=()=>{let p=0,m=0;st.sel.forEach(i=>{p+=SERVICOS[i].p;m+=SERVICOS[i].min});return {p,m}};
+
+function renderSvcs(){
+  $('#chips').innerHTML=cats.map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${c===st.cat}">${esc(c)}</button>`).join('');
+  $('#svcs').innerHTML=SERVICOS.map((s,i)=>st.cat!=='Todos'&&s.cat!==st.cat?'':`<div class="svc${st.sel.has(i)?' on':''}"><img src="${s.img}" alt="${esc(s.nome)}" loading="lazy"><b>${esc(s.nome)}</b><small>${esc(dur(s.min))}${s.obs?' · '+esc(s.obs):''}</small><button type="button" class="op" data-i="${i}" aria-pressed="${st.sel.has(i)}"><span>${st.sel.has(i)?'✓ Selecionado':'Selecionar'}</span><b>${brl(s.p)}</b></button></div>`).join('');
+}
+
+function days(){
+  const out=[],n=new Date();n.setHours(0,0,0,0);
+  for(let i=0;i<DIAS;i++){const d=new Date(n);d.setDate(n.getDate()+i);if(HORARIO[d.getDay()])out.push(d)}
+  return out;
+}
+function slots(d){
+  const h=HORARIO[d.getDay()];if(!h)return [];
+  const need=Math.max(total().m,INTERVALO),o=toMin(h[0]),c=toMin(h[1]),out=[];
+  const now=new Date(),isToday=d.toDateString()===now.toDateString(),min=now.getHours()*60+now.getMinutes()+ANTECEDENCIA;
+  for(let t=o;t+need<=c;t+=INTERVALO){if(!isToday||t>=min)out.push(t)}
+  return out;
+}
+function renderDays(){
+  const ds=days();
+  if(st.day===null){st.day=ds.findIndex(d=>slots(d).length);if(st.day<0)st.day=0}
+  $('#days').innerHTML=ds.map((d,i)=>`<button type="button" class="day" data-i="${i}" aria-pressed="${i===st.day}"><small>${d.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.','')}</small><b>${d.getDate()}</b><small>${d.toLocaleDateString('pt-BR',{month:'short'}).replace('.','')}</small></button>`).join('');
+  const d=ds[st.day];
+  $('#month').textContent=d.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
+  const sl=slots(d);
+  $('#times').innerHTML=sl.length?sl.map(t=>`<button type="button" class="time" data-t="${t}" aria-pressed="${t===st.time}">${hm(t)}</button>`).join(''):`<div class="empty" style="grid-column:1/-1">Sem horários para ${esc(dur(total().m))} de atendimento neste dia. Escolha outro dia.</div>`;
+  $('#durHint').textContent='Tempo estimado do atendimento: '+dur(total().m)+'. Terça a sábado, das 9h às 20h; domingo, das 10h às 19h. Segunda fechado.';
+  const el=$('#days').children[st.day];if(el&&st._scroll){el.scrollIntoView({block:'nearest',inline:'nearest'});st._scroll=false}
+}
+
+function message(){
+  const d=days()[st.day],t=total(),names=[...st.sel].map(i=>'• '+SERVICOS[i].nome+' – '+brl(SERVICOS[i].p)).join('\n');
+  return `Olá, Victoria! Quero agendar:\n\n*Serviços:*\n${names}\n\n*Data:* ${DN[d.getDay()]}, ${d.toLocaleDateString('pt-BR')} às ${hm(st.time)}\n*Tempo estimado:* ${dur(t.m)}\n*Valor estimado:* ${brl(t.p)}\n\n*Nome:* ${$('#nome').value.trim()}\n*WhatsApp:* ${$('#tel').value.trim()}`+($('#obs').value.trim()?`\n*Obs.:* ${$('#obs').value.trim()}`:'');
+}
+const waUrl=()=>'https://wa.me/'+WHATS+'?text='+encodeURIComponent(message());
+
+function renderSum(){
+  const d=days()[st.day],t=total();
+  $('#sum').innerHTML=`<dl><dt>Profissional</dt><dd>Victoria</dd><dt>Serviços</dt><dd>${[...st.sel].map(i=>esc(SERVICOS[i].nome)).join('<br>')}</dd><dt>Data</dt><dd>${DN[d.getDay()]}, ${d.toLocaleDateString('pt-BR')}</dd><dt>Início</dt><dd>${hm(st.time)}</dd><dt>Duração</dt><dd>${dur(t.m)}</dd><dt>Total</dt><dd class="big">${brl(t.p)}</dd><dt>Local</dt><dd>Rua Antônio Ludgero dos Santos, 55 · Rádio Clube</dd></dl>`;
+}
+
+function canNext(){return st.step===1?st.pro:st.step===2?st.sel.size>0:st.step===3?st.time!==null:true}
+function valid(){
+  const n=$('#nome').value.trim(),tel=$('#tel').value.replace(/\D/g,'');
+  $('#eNome').textContent=n.length<2?'Digite seu nome.':'';
+  $('#eTel').textContent=tel.length<10?'Digite um WhatsApp com DDD.':'';
+  return n.length>=2&&tel.length>=10;
+}
+
+function render(){
+  for(let i=1;i<=5;i++)$('#v'+i).hidden=i!==st.step;
+  [...$('#steps').children].forEach((li,i)=>{li.className=i+1===st.step?'on':i+1<st.step?'done':''});
+  $('#pro').setAttribute('aria-pressed',st.pro);
+  const t=total();
+  $('#tot').innerHTML=st.sel.size?`${st.sel.size} serviço${st.sel.size>1?'s':''} · ${esc(dur(t.m))}<br><b>${brl(t.p)}</b>`:(st.step===1?'Toque na Victoria para continuar':'Nenhum serviço selecionado');
+  $('#bar').hidden=st.step===5;
+  $('#back').hidden=st.step===1;
+  const nx=$('#next');
+  nx.textContent=st.step===4?'Confirmar pelo WhatsApp':'Próximo';
+  nx.toggleAttribute('disabled',!canNext());
+  nx.setAttribute('aria-disabled',!canNext());
+  if(st.step===4){nx.href=waUrl();nx.target='_blank';nx.rel='noopener'}else{nx.href='#';nx.removeAttribute('target')}
+  if(st.step===2)renderSvcs();
+  if(st.step===3)renderDays();
+  if(st.step===4)renderSum();
+}
+const go=s=>{st.step=s;render();$('#agendar').scrollIntoView({block:'start'})};
+
+$('#pro').addEventListener('click',()=>{st.pro=true;go(2)});
+$('#chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;st.cat=b.dataset.c;renderSvcs()});
+$('#svcs').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;const i=+b.dataset.i;st.sel.has(i)?st.sel.delete(i):st.sel.add(i);st.time=null;st.day=null;render()});
+$('#days').addEventListener('click',e=>{const b=e.target.closest('.day');if(!b)return;st.day=+b.dataset.i;st.time=null;render()});
+$('#times').addEventListener('click',e=>{const b=e.target.closest('.time');if(!b)return;st.time=+b.dataset.t;render()});
+$('#dPrev').addEventListener('click',()=>$('#days').scrollBy({left:-$('#days').clientWidth*.8}));
+$('#dNext').addEventListener('click',()=>$('#days').scrollBy({left:$('#days').clientWidth*.8}));
+$('#back').addEventListener('click',()=>go(st.step-1));
+$('#next').addEventListener('click',e=>{
+  if(!canNext()){e.preventDefault();return}
+  if(st.step<4){e.preventDefault();if(st.step===2)st._scroll=true;go(st.step+1);return}
+  if(!valid()){e.preventDefault();return}
+  st.msg=message();$('#waAgain').href=waUrl();
+  try{localStorage.setItem('vic_cliente',JSON.stringify({n:$('#nome').value,t:$('#tel').value}))}catch(_){}
+  $('#next').href=waUrl();setTimeout(()=>go(5),50);
+});
+['nome','tel','obs'].forEach(id=>$('#'+id).addEventListener('input',()=>{if(st.step===4)$('#next').href=waUrl()}));
+$('#tel').addEventListener('input',e=>{let v=e.target.value.replace(/\D/g,'').slice(0,11);e.target.value=v.length>6?`(${v.slice(0,2)}) ${v.slice(2,v.length-4)}-${v.slice(-4)}`:v.length>2?`(${v.slice(0,2)}) ${v.slice(2)}`:v;$('#next').href=st.step===4?waUrl():'#'});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(st.msg);$('#copyMsg').textContent='Mensagem copiada. Cole no WhatsApp da Victoria: (13) 99199-7615.'}catch(_){$('#copyMsg').textContent='Não deu para copiar. Envie para (13) 99199-7615.'}});
+$('#restart').addEventListener('click',()=>{st.sel.clear();st.time=null;st.day=null;st.cat='Todos';go(2)});
+try{const c=JSON.parse(localStorage.getItem('vic_cliente')||'null');if(c){$('#nome').value=c.n||'';$('#tel').value=c.t||''}}catch(_){}
+render();
+}
+</script>
+</body>
+</html>
